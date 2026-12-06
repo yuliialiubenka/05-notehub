@@ -1,8 +1,49 @@
+/* Segoe UI (Windows) has a tall ascent, so text looks shifted down inside buttons and inputs.
+   These faces reuse the installed font with balanced metrics; on other systems they are skipped. */
+@font-face {
+    font-family: 'Segoe UI Balanced';
+    src: local('Segoe UI');
+    font-weight: 400;
+    ascent-override: 101.5%;
+    descent-override: 31.5%;
+    line-gap-override: 0%;
+}
+
+@font-face {
+    font-family: 'Segoe UI Balanced';
+    src: local('Segoe UI Semibold');
+    font-weight: 600;
+    ascent-override: 101.5%;
+    descent-override: 31.5%;
+    line-gap-override: 0%;
+}
+
+@font-face {
+    font-family: 'Segoe UI Balanced';
+    src: local('Segoe UI Bold');
+    font-weight: 700;
+    ascent-override: 101.5%;
+    descent-override: 31.5%;
+    line-gap-override: 0%;
+}
+
 body {
     margin: 0;
+    min-height: 100vh;
+    background-color: #f8f9fa;
     font-family:
-        -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell',
-        'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+        'Segoe UI Balanced',
+        -apple-system,
+        BlinkMacSystemFont,
+        'Segoe UI',
+        'Roboto',
+        'Oxygen',
+        'Ubuntu',
+        'Cantarell',
+        'Fira Sans',
+        'Droid Sans',
+        'Helvetica Neue',
+        sans-serif;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
 }
